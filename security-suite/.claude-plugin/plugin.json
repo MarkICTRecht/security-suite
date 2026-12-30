@@ -1,6 +1,6 @@
 {
   "name": "security-suite",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "All-in-one security toolkit for Claude Code: 29 skills + 6 specialist subagents + commands. Offensive security (pentest, red team, cloud, mobile, Web3, AD, privesc, wireless, phishing), defensive review (OWASP 2025/2026, multi-language SAST via MEDUSA), reconnaissance automation (ReconForge), browser-based testing of running web apps (agent-browser), supply-chain security (Dependabot), curated SecLists wordlists/payloads/patterns, plus a full-codebase scan framework (/security-scan) and code-review commands.",
   "author": {
     "name": "Combined by ICTRecht (Mark Zijlstra)",

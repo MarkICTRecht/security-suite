@@ -3,15 +3,19 @@
 All notable changes to Security Suite are documented here.
 This project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## v1.2.0 (2026-12-30)
 
 ### Added
 - `browser-security-testing`: wraps **agent-browser** (Apache-2.0), installed at runtime,
-  to test running web apps in a real browser. `/security-scan` is unchanged.
+  to test running web apps in a real browser.
+- Scan dashboard: a fix button per finding, for use in the chat.
+
+### Changed
+- The scan workflow always surfaces the `report.html` dashboard.
 
 ### Fixed
 - README pointed to a hooks file that does not exist; it is `hooks/hooks.json`.
-- Skill count in the marketplace description was out of date.
+- Skill count in the marketplace description, and its version number, were out of date.
 
 ## v1.1.0 — 2026-06-29
 

@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Unified security marketplace combining seven upstream projects into one Claude Code plugin: offensive skills + subagents, OWASP defensive review, MEDUSA SAST, ReconForge recon, agent-browser web app testing, Dependabot supply-chain security, SecLists wordlists, and ponytail code-review.",
-    "version": "1.0.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "security-suite",
       "source": "./security-suite",
       "description": "All-in-one security toolkit: 29 skills, 6 specialist subagents, and code-review commands spanning offensive, defensive, recon, and supply-chain security.",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "category": "security",
       "author": {
         "name": "ICTRecht (Mark Zijlstra)",
