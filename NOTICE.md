@@ -1,6 +1,6 @@
 # NOTICE — attribution, licensing & sanitization
 
-**Security Suite** is a curated combination of six independent, publicly available
+**Security Suite** is a curated combination of seven independent, publicly available
 upstream projects. All credit for the original skills, agents, tools, and content
 belongs to their respective authors. This package re-organizes them into a single
 Claude Code plugin; it does not claim original authorship of the upstream material.
@@ -16,14 +16,15 @@ Claude Code plugin; it does not claim original authorship of the upstream materi
 | Wordlist/payload data | D. Miessler — SecLists | **MIT** | partial (text only) | https://github.com/danielmiessler/SecLists |
 | `recon-automation` (wraps ReconForge) | ferasbusiness666 — ReconForge | **MIT** | no — installed at runtime | https://github.com/ferasbusiness666/ReconForge |
 | `sast-scanning` (wraps MEDUSA) | Pantheon-Security — medusa | **AGPL-3.0** | no — installed at runtime | https://github.com/Pantheon-Security/medusa |
+| `browser-security-testing` (wraps agent-browser) | Vercel Labs (agent-browser) | **Apache-2.0** | no, installed at runtime | https://github.com/vercel-labs/agent-browser |
 | `dependency-security` (Dependabot) | original content; references GitHub docs | MIT (this pkg) | n/a | https://github.com/dependabot |
 
 Full license texts are in the [`licenses/`](licenses/) directory. The overall
 licensing model is explained in [`LICENSE`](LICENSE).
 
 **Licensing in one line:** everything *bundled* in this package is MIT (with each
-author's copyright retained in `licenses/`); the two *wrapped* tools — ReconForge (MIT)
-and **MEDUSA (AGPL-3.0)** — are not redistributed here but installed from their own
+author's copyright retained in `licenses/`); the three *wrapped* tools — ReconForge (MIT),
+agent-browser (Apache-2.0) and **MEDUSA (AGPL-3.0)** — are not redistributed here but installed from their own
 sources at runtime, so AGPL copyleft does not attach to this package.
 
 The SecLists-derived skills ultimately reference Daniel Miessler's **SecLists**
@@ -55,8 +56,8 @@ authorized targets.
 
 ## Standalone tools
 
-`recon-automation` and `sast-scanning` are **wrapper skills**: they install and drive
-ReconForge and MEDUSA from their upstream sources (pip/git) rather than vendoring the
+`recon-automation`, `sast-scanning` and `browser-security-testing` are **wrapper skills**:
+they install and drive ReconForge, MEDUSA and agent-browser from their upstream sources (pip/git/npm) rather than vendoring the
 full source trees here. This keeps the plugin small and lets the tools update upstream.
 
 ## Responsible use

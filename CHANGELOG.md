@@ -3,6 +3,16 @@
 All notable changes to Security Suite are documented here.
 This project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Added
+- `browser-security-testing`: wraps **agent-browser** (Apache-2.0), installed at runtime,
+  to test running web apps in a real browser. `/security-scan` is unchanged.
+
+### Fixed
+- README pointed to a hooks file that does not exist; it is `hooks/hooks.json`.
+- Skill count in the marketplace description was out of date.
+
 ## v1.1.0 — 2026-06-29
 
 First public release of **Security Suite** — a single Claude Code plugin that unifies

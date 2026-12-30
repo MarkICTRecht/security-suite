@@ -1,7 +1,7 @@
 # Security Suite — unified Claude Code security plugin
 
-A single Claude Code plugin that combines **six upstream security projects** into one
-coherent toolkit: **28 skills**, **6 specialist subagents**, and **7 commands**,
+A single Claude Code plugin that combines **seven upstream projects** into one
+coherent toolkit: **29 skills**, **6 specialist subagents**, and **7 commands**,
 spanning offensive security, defensive review, reconnaissance automation, software
 supply-chain security, and a reusable **full-codebase scan framework**.
 
@@ -35,6 +35,7 @@ supply-chain security, and a reusable **full-codebase scan framework**.
 | [awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) | 7 SecLists-based skills (wordlists, payloads, patterns, webshells, LLM testing) — sanitized |
 | [ReconForge](https://github.com/ferasbusiness666/ReconForge) | wrapped as the `recon-automation` skill |
 | [medusa](https://github.com/Pantheon-Security/medusa) | wrapped as the `sast-scanning` skill (70+ linters) |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | wrapped as the `browser-security-testing` skill (tests running web apps) |
 | [Dependabot](https://github.com/dependabot) | new `dependency-security` skill (supply-chain) |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | code-review commands + hooks (secure, minimal code) |
 
@@ -56,10 +57,10 @@ supply-chain security, and a reusable **full-codebase scan framework**.
 ```
 
 The plugin auto-discovers everything under `security-suite/skills`, `…/agents`,
-`…/commands`, runs `…/scripts/`, and wires `…/hooks/claude-codex-hooks.json`.
+`…/commands`, runs `…/scripts/`, and wires `…/hooks/hooks.json`.
 
-The two wrapped tools (ReconForge, MEDUSA) are **not bundled** — their skills install
-them on first use via `pip`/`git`, so nothing extra is needed up front.
+The three wrapped tools (ReconForge, MEDUSA, agent-browser) are **not bundled** — their
+skills install them on first use via `pip`/`git`/`npm`, so nothing extra is needed up front.
 
 ## Repository layout
 
@@ -70,7 +71,7 @@ security-suite/                      ← marketplace repo (share this)
 ├─ licenses/                         ← full upstream license texts
 └─ security-suite/                   ← the plugin itself
    ├─ .claude-plugin/plugin.json
-   ├─ skills/      (28 skills)
+   ├─ skills/      (29 skills)
    ├─ agents/      (6 subagents)
    ├─ commands/    (7 commands incl. /security-scan)
    ├─ scripts/     (security-scan.sh — the scan engine)
@@ -117,6 +118,7 @@ readable script.
 
 ### 🔴 Offensive — exploitation
 - `web-app-security` — SQLi, XSS, command injection, JWT, SSRF, file upload, XXE
+- `browser-security-testing`: drives **agent-browser** against a running app: cookie flags, headers, access control, IDOR, XSS confirmation
 - `api-security-testing` — REST/GraphQL auth bypass, IDOR, mass assignment, rate limits
 - `active-directory-attacks` — Kerberoasting, ASREPRoast, DCSync, PtH/PtT, BloodHound
 - `wireless-attacks` — WPA/WPA2 cracking, WPS, Evil Twin, deauth
@@ -172,11 +174,11 @@ This is an aggregate work; parts carry different licenses. Full texts are in
 [`licenses/`](licenses/); the model is set out in [`LICENSE`](LICENSE).
 
 - **Original content** (scan framework, the `security-audit` / `sast-scanning` /
-  `recon-automation` / `dependency-security` skills, manifests, docs) — **MIT**,
+  `recon-automation` / `dependency-security` / `browser-security-testing` skills, manifests, docs) — **MIT**,
   © 2026 ICTRecht / Mark Zijlstra.
 - **Bundled upstream** (secskills, claude-code-owasp, awesome-skills-security, ponytail,
   and the SecLists-derived wordlists) — all **MIT**, original copyright notices retained.
-- **Wrapped, not bundled:** ReconForge (**MIT**) and **MEDUSA (AGPL-3.0)** are installed
+- **Wrapped, not bundled:** ReconForge (**MIT**), agent-browser (**Apache-2.0**) and **MEDUSA (AGPL-3.0)** are installed
   from their own sources at runtime. No MEDUSA source ships here, so its AGPL copyleft
   does not attach to this package — but when you install MEDUSA you receive it under
   AGPL-3.0 and must comply with that license in your own use.

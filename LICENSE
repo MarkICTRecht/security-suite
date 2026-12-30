@@ -12,7 +12,7 @@ file explains the overall position; the full text of every upstream license is i
 The following parts are original to this distribution and are released under the MIT
 License (below): the unified marketplace/plugin manifests, the full-codebase scan
 framework (`security-suite/scripts/security-scan.sh`), the `security-audit`,
-`sast-scanning`, `recon-automation`, and `dependency-security` skills, the
+`sast-scanning`, `recon-automation`, `dependency-security`, and `browser-security-testing` skills, the
 `/security-scan` command, and the README/NOTICE documentation.
 
 MIT License
@@ -57,6 +57,7 @@ from their own upstream sources at runtime, where they are governed by their own
 licenses:
 
   - ReconForge  — MIT License        © 2026 ferasbusiness666   licenses/ReconForge-MIT.txt
+  - agent-browser: Apache-2.0       © Vercel                  licenses/agent-browser-Apache-2.0.txt
   - MEDUSA      — GNU AGPL-3.0        © Pantheon-Security       licenses/medusa-AGPL-3.0.txt
 
 Because no MEDUSA source code is included here, this aggregate is not a derivative of
